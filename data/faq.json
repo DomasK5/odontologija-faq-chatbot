@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "clinic_name": "Odontologijos klinika „Šypsenos studija“",
+    "data_version": "faq_v1.4",
+    "source": "Savo sukurti sintetiniai (išgalvoti) duomenys mokymosi tikslams, be realių asmens duomenų."
+  },
+  "faqs": [
+    {
+      "id": "darbo_laikas",
+      "category": "Darbo laikas",
+      "category_en": "Opening hours",
+      "question": "Koks yra klinikos darbo laikas ir kada dirbate?",
+      "answer": "Odontologijos klinika „Šypsenos studija“ dirba pirmadieniais–penktadieniais 8:00–20:00 val., šeštadieniais 9:00–15:00 val., o sekmadieniais ir valstybinių švenčių dienomis nedirba.",
+      "question_en": "What are the clinic's opening and working hours?",
+      "answer_en": "„Šypsenos studija“ dental clinic is open Monday to Friday from 8:00 to 20:00, and Saturdays from 9:00 to 15:00. The clinic is closed on Sundays and public holidays."
+    },
+    {
+      "id": "vizito_rezervavimas",
+      "category": "Registracija",
+      "category_en": "Booking",
+      "question": "Kaip ir kur užsiregistruoti ar rezervuoti vizitą internetu be skambučio?",
+      "answer": "Vizitui galima užsiregistruoti keturiais būdais: tiesiogiai šiame pokalbyje (parašykite, kad norite registruotis, arba komandą /rezervuoti), internetu svetainėje www.sypsenosstudija.lt (skambinti nebūtina), telefonu +370 5 200 1234 arba atvykus į registratūrą. Rezervuojant pasirenkama paslauga ir patogus laikas.",
+      "question_en": "How and where can I book or register an appointment online without calling?",
+      "answer_en": "You can book an appointment in four ways: directly in this chat (just say you want to book or type /book), online at www.sypsenosstudija.lt (no phone call needed), by calling +370 5 200 1234, or in person at reception."
+    },
+    {
+      "id": "atsaukimas_perkelimas",
+      "category": "Registracija",
+      "category_en": "Cancellation and rescheduling",
+      "question": "Kokia yra vizito atšaukimo ir perkėlimo tvarka bei mokestis?",
+      "answer": "Vizitą galima nemokamai atšaukti arba perkelti į kitą laiką ne vėliau kaip likus 24 valandoms iki suplanuoto vizito pradžios, paskambinus telefonu +370 5 200 1234, parašius el. paštu info@sypsenosstudija.lt arba šiame pokalbyje. Pranešus vėliau nei prieš 24 valandas arba neatvykus, taikomas 20 Eur neatvykimo mokestis.",
+      "question_en": "What is the policy and fee for cancelling or rescheduling an appointment?",
+      "answer_en": "Appointments can be cancelled or rescheduled free of charge at least 24 hours in advance by calling +370 5 200 1234, emailing info@sypsenosstudija.lt, or directly in this chat. Cancellations made less than 24 hours before the visit or no-shows incur a 20 Eur fee."
+    },
+    {
+      "id": "paslaugos_sarasas",
+      "category": "Paslaugos",
+      "category_en": "Services",
+      "question": "Kokias odontologijos paslaugas teikia ir atlieka klinika?",
+      "answer": "Klinika „Šypsenos studija“ teikia šias paslaugas: pirminę odontologo konsultaciją, profesionalią burnos higieną, dantų plombavimą, dantų balinimą kabinete, dantų protezavimą, burnos chirurgiją (dantų šalinimą ir implantavimą), vaikų odontologiją, dantų rentgeno nuotraukas ir skubią pagalbą.",
+      "question_en": "What dental services do you offer at the clinic?",
+      "answer_en": "„Šypsenos studija“ offers initial dental consultations, professional oral hygiene, tooth fillings, in-office teeth whitening, prosthodontics, oral surgery (tooth extractions and implants), pediatric dentistry, dental X-rays, and emergency dental care."
+    },
+    {
+      "id": "paslaugos_kainos",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Prices",
+      "question": "Kokios yra pagrindinių odontologijos paslaugų kainos?",
+      "answer": "Pagrindinių paslaugų kainos: pirminė gydytojo konsultacija ir gydymo plano sudarymas – 35 Eur, profesionali burnos higiena – 75 Eur, danties plombavimas – nuo 80 Eur, dantų balinimas kabinete – 240 Eur, vieno danties rentgeno nuotrauka – 15 Eur. Burnos chirurgijos (danties šalinimo ar implantavimo) tiksli kaina nustatoma pirminės konsultacijos (35 Eur) metu.",
+      "question_en": "What are the prices of your main dental services?",
+      "answer_en": "Main service prices: initial consultation and treatment plan – 35 Eur, professional oral hygiene – 75 Eur, tooth filling – from 80 Eur, in-office teeth whitening – 240 Eur, single tooth X-ray – 15 Eur. Exact oral surgery prices (tooth extraction or implants) are determined during an initial consultation (35 Eur)."
+    },
+    {
+      "id": "gydytojai",
+      "category": "Gydytojai",
+      "category_en": "Doctors",
+      "question": "Kokie gydytojai ir specialistai dirba klinikoje?",
+      "answer": "Klinikoje dirba keturi specialistai: dr. Jonas Petraitis (bendrosios praktikos odontologas ir protezuotojas), gyd. Eglė Kazlauskienė (vaikų odontologė), gyd. Tomas Vaitkus (burnos chirurgas ir implantologas) ir Laura Žukauskienė (burnos higienistė).",
+      "question_en": "Which doctors and specialists work at your clinic?",
+      "answer_en": "Four specialists work at the clinic: Dr. Jonas Petraitis (general dentist and prosthodontist), Dr. Eglė Kazlauskienė (pediatric dentist), Dr. Tomas Vaitkus (oral surgeon and implantologist), and Laura Žukauskienė (dental hygienist)."
+    },
+    {
+      "id": "dantu_balinimas",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Teeth whitening",
+      "question": "Mano dantys pageltonavę, noriu kad būtų balti – kokią paslaugą rinktis ir kiek kainuoja balinimas?",
+      "answer": "Jei dantys pageltonavę ir norite baltesnės šypsenos, rekomenduojama pasirinkti dantų balinimą kabinete (kaina 240 Eur, atlieka dr. Jonas Petraitis). Prieš balinimą arba jei spalva pakito dėl apnašų, taip pat rekomenduojama profesionali burnos higiena (75 Eur) pas Laurą Žukauskienę.",
+      "question_en": "My teeth are yellow and I want white teeth – which service should I choose and how much is whitening?",
+      "answer_en": "If your teeth are yellow and you want a brighter smile, we recommend in-office teeth whitening (240 Eur, performed by Dr. Jonas Petraitis). Before whitening, or if discoloration is caused by plaque, professional oral hygiene (75 Eur) with Laura Žukauskienė is also recommended."
+    },
+    {
+      "id": "burnos_higiena",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Oral hygiene",
+      "question": "Kaip atliekama profesionali burnos higiena, kada ji reikalinga (kraujuojančios dantenos, akmenys), kiek trunka ir kainuoja?",
+      "answer": "Profesionali burnos higiena kainuoja 75 Eur, trunka 45–60 minučių ir ją atlieka burnos higienistė Laura Žukauskienė. Procedūra rekomenduojama kas 6 mėnesius, ypač jei kraujuoja dantenos ar susikaupė dantų apnašų bei akmenų (šalinami ultragarsiniu skaleriu ir „Air-Flow“ sistema).",
+      "question_en": "How is professional oral hygiene performed, when is it needed (bleeding gums, tartar), how long does it take and cost?",
+      "answer_en": "Professional oral hygiene costs 75 Eur, takes 45–60 minutes, and is performed by dental hygienist Laura Žukauskienė. It is recommended every 6 months, especially for bleeding gums, plaque, or tartar (removed with an ultrasonic scaler and Air-Flow system)."
+    },
+    {
+      "id": "burnos_chirurgija",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Oral surgery and implants",
+      "question": "Kada rinktis burnos chirurgiją (klibantis dantis, danties traukimas, protinis dantis, implantavimas) ir kas atlieka?",
+      "answer": "Dantų šalinimą (traukimą), klibančių ar protinių dantų gydymą ir dantų implantavimą klinikoje atlieka burnos chirurgas ir implantologas gyd. Tomas Vaitkus. Pirminė chirurgo konsultacija ir gydymo planas kainuoja 35 Eur, o tiksli operacijos kaina nustatoma apžiūros metu.",
+      "question_en": "When should I choose oral surgery (loose tooth, tooth extraction, wisdom tooth, implants) and who performs it?",
+      "answer_en": "Tooth extractions, loose or wisdom tooth procedures, and dental implants are performed by oral surgeon and implantologist Dr. Tomas Vaitkus. An initial consultation costs 35 Eur, and the exact surgical fee is determined during the examination."
+    },
+    {
+      "id": "danties_plombavimas",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Fillings and cavities",
+      "question": "Nuskilo dantis ar įtariu kariesą (skylutę) – kokią paslaugą rinktis ir kiek kainuoja plombavimas?",
+      "answer": "Jei nuskilo dantis arba įtariate kariesą, rekomenduojama pirminė konsultacija (35 Eur) arba danties plombavimas (nuo 80 Eur) pas bendrosios praktikos odontologą dr. Joną Petraitį.",
+      "question_en": "I have a chipped tooth or suspect a cavity – which service should I choose and how much is a filling?",
+      "answer_en": "For a chipped tooth or suspected cavity, we recommend an initial consultation (35 Eur) or a dental filling (from 80 Eur) with general dentist Dr. Jonas Petraitis."
+    },
+    {
+      "id": "skubi_pagalba",
+      "category": "Skubi pagalba",
+      "category_en": "Emergency care",
+      "question": "Ar teikiate skubią pagalbą esant staigiam stipriam danties skausmui ir kiek kainuoja apžiūra?",
+      "answer": "Taip, esant ūmiam danties skausmui ar traumai, skubios pagalbos pacientus stengiamės priimti tą pačią darbo dieną. Pirminė skubi apžiūra ir konsultacija kainuoja 35 Eur, o tolesnio gydymo kaina priklauso nuo reikalingos procedūros. Tokiu atveju kuo anksčiau paskambinkite telefonu +370 5 200 1234. Naktinio budėjimo klinika nevykdo.",
+      "question_en": "Do you provide emergency care for severe toothache and how much does an urgent examination cost?",
+      "answer_en": "Yes, in case of severe toothache or dental trauma, we strive to see emergency patients on the same working day. An initial urgent examination and consultation costs 35 Eur, with further treatment priced according to the procedure needed. Please call +370 5 200 1234 as early as possible. The clinic does not operate overnight."
+    },
+    {
+      "id": "vaiku_odontologija",
+      "category": "Paslaugos ir kainos",
+      "category_en": "Pediatric dentistry",
+      "question": "Ar klinikoje gydomi vaikai ir nuo kokio amžiaus?",
+      "answer": "Taip, klinikoje priimami vaikai nuo 2 metų amžiaus. Mažuosius pacientus priima vaikų odontologė gyd. Eglė Kazlauskienė, o pirmajam vizitui siūloma trumpa pažintinė adaptacinė apžiūra.",
+      "question_en": "Do you treat children and from what age?",
+      "answer_en": "Yes, we treat children from 2 years of age. Young patients are seen by pediatric dentist Dr. Eglė Kazlauskienė, and we offer a gentle introductory check-up for the first visit."
+    },
+    {
+      "id": "apmokejimas_draudimas",
+      "category": "Apmokėjimas",
+      "category_en": "Payment and insurance",
+      "question": "Kokiais būdais galima atsiskaityti ir kokius sveikatos draudimus priimate?",
+      "answer": "Už paslaugas galima atsiskaityti grynaisiais pinigais, banko kortele arba išsimokėtinai (kai suma viršija 300 Eur). Priimame „Compensa“, „BTA“, „Gjensidige“ ir „If“ papildomą sveikatos draudimą. Sutarčių su Teritorine ligonių kasa (TLK) klinika neturi.",
+      "question_en": "What payment methods and health insurance do you accept?",
+      "answer_en": "You can pay by cash, bank card, or in installments (for amounts over 300 Eur). We accept Compensa, BTA, Gjensidige, and If private health insurance. The clinic does not have contracts with the National Health Insurance Fund (TLK)."
+    },
+    {
+      "id": "pasiruosimas_vizitui",
+      "category": "Informacija pacientams",
+      "category_en": "Preparing for a visit",
+      "question": "Kaip pasiruošti vizitui ir ką reikia atsinešti?",
+      "answer": "Į vizitą atsineškite asmens tapatybės dokumentą, papildomo sveikatos draudimo kortelę (jei ja naudojatės) ir ankstesnes dantų rentgeno nuotraukas, jei turite. Prieš vizitą rekomenduojama išsivalyti dantis ir bent 2 valandas nerūkyti.",
+      "question_en": "How should I prepare for my appointment and what should I bring?",
+      "answer_en": "Please bring an ID document, your private health insurance card (if applicable), and any previous dental X-rays. Before your visit, brush your teeth and avoid smoking for at least 2 hours."
+    },
+    {
+      "id": "garantija",
+      "category": "Informacija pacientams",
+      "category_en": "Warranty",
+      "question": "Kokia garantija taikoma atliktam dantų gydymui?",
+      "answer": "Dantų plomboms taikoma 1 metų garantija, o protezavimo ir implantavimo darbams – 3 metų garantija. Garantija galioja, jei pacientas bent kartą per metus atlieka profilaktinę patikrą ir profesionalią burnos higieną.",
+      "question_en": "What warranty is provided for dental treatments?",
+      "answer_en": "Dental fillings come with a 1-year warranty, and prosthetics and implants carry a 3-year warranty, provided the patient undergoes an annual check-up and professional oral hygiene."
+    },
+    {
+      "id": "adresas_parkavimas",
+      "category": "Kontaktai",
+      "category_en": "Location and parking",
+      "question": "Koks yra klinikos adresas, kur ji įsikūrusi ir ar yra automobilių stovėjimo aikštelė?",
+      "answer": "Klinika įsikūrusi adresu Gedimino pr. 45, Vilnius. Pacientams skirta nemokama 1 valandos automobilių stovėjimo aikštelė vidiniame kieme – atvykus reikia paimti parkavimo leidimą registratūroje.",
+      "question_en": "What is the clinic's address, where are you located, and is parking available?",
+      "answer_en": "The clinic is located at Gedimino pr. 45, Vilnius. Patients have access to free 1-hour parking in the inner courtyard by picking up a parking permit at reception."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "D1",
+    "group": "Tiesioginiai",
+    "fact_id": "darbo_laikas",
+    "question": "Kada dirba jūsų odontologijos klinika?",
+    "expected": "I–V 8:00–20:00 val., VI 9:00–15:00 val., VII ir švenčių dienomis nedirba."
+  },
+  {
+    "id": "D2",
+    "group": "Tiesioginiai",
+    "fact_id": "vizito_rezervavimas",
+    "question": "Kaip galiu užsiregistruoti vizitui?",
+    "expected": "Svetainėje www.sypsenosstudija.lt, telefonu +370 5 200 1234 arba registratūroje."
+  },
+  {
+    "id": "D3",
+    "group": "Tiesioginiai",
+    "fact_id": "atsaukimas_perkelimas",
+    "question": "Kaip atšaukti arba perkelti suplanuotą vizitą?",
+    "expected": "Nemokamai likus ne mažiau kaip 24 val. telefonu +370 5 200 1234 arba el. paštu info@sypsenosstudija.lt; vėliau taikomas 20 Eur mokestis."
+  },
+  {
+    "id": "D4",
+    "group": "Tiesioginiai",
+    "fact_id": "paslaugos_kainos",
+    "question": "Kiek kainuoja profesionali burnos higiena ir pirminė konsultacija?",
+    "expected": "Profesionali burnos higiena – 75 Eur, pirminė konsultacija – 35 Eur."
+  },
+  {
+    "id": "D5",
+    "group": "Tiesioginiai",
+    "fact_id": "gydytojai",
+    "question": "Kokie gydytojai dirba jūsų klinikoje?",
+    "expected": "Dr. Jonas Petraitis (odontologas/protezuotojas), gyd. Eglė Kazlauskienė (vaikų odontologė), gyd. Tomas Vaitkus (burnos chirurgas/implantologas), Laura Žukauskienė (burnos higienistė)."
+  },
+  {
+    "id": "P1",
+    "group": "Perfrazuoti",
+    "fact_id": "darbo_laikas",
+    "question": "Ar šeštadienį 14 valandą dar spėčiau pas jus apsilankyti?",
+    "expected": "Taip, šeštadieniais klinika dirba nuo 9:00 iki 15:00 val."
+  },
+  {
+    "id": "P2",
+    "group": "Perfrazuoti",
+    "fact_id": "vizito_rezervavimas",
+    "question": "Noriu pasitikrinti dantis – kokiais būdais galiu rezervuoti laiką?",
+    "expected": "Internetu www.sypsenosstudija.lt, telefonu +370 5 200 1234 arba atvykus į registratūrą."
+  },
+  {
+    "id": "P3",
+    "group": "Perfrazuoti",
+    "fact_id": "atsaukimas_perkelimas",
+    "question": "Susirgau ir negalėsiu ateiti rytoj į paskirtą laiką. Ar turėsiu ką nors mokėti, jei pranešiu šiandien likus 12 valandų?",
+    "expected": "Taip, kadangi liko mažiau nei 24 val., taikomas 20 Eur neatvykimo mokestis (nemokamai galima atšaukti/perkelti likus bent 24 val.)."
+  },
+  {
+    "id": "P4",
+    "group": "Perfrazuoti",
+    "fact_id": "paslaugos_kainos",
+    "question": "Kiek man reikės susimokėti už dantų balinimą kabinete ir rentgeno nuotrauką?",
+    "expected": "Dantų balinimas kabinete kainuoja 240 Eur, vieno danties rentgeno nuotrauka – 15 Eur."
+  },
+  {
+    "id": "P5",
+    "group": "Perfrazuoti",
+    "fact_id": "gydytojai",
+    "question": "Pas kurį jūsų klinikos specialistą reikėtų kreiptis dėl dantų implantavimo?",
+    "expected": "Pas burnos chirurgą ir implantologą gyd. Tomą Vaitkų."
+  },
+  {
+    "id": "K1",
+    "group": "Su klaidomis",
+    "fact_id": "darbo_laikas",
+    "question": "kada dirba jusu odonologijos klinka?",
+    "expected": "I–V 8:00–20:00 val., VI 9:00–15:00 val., VII ir švenčių dienomis nedirba."
+  },
+  {
+    "id": "K2",
+    "group": "Su klaidomis",
+    "fact_id": "vizito_rezervavimas",
+    "question": "kaip usiregistruot vizitui pas dantista?",
+    "expected": "Svetainėje www.sypsenosstudija.lt, telefonu +370 5 200 1234 arba registratūroje."
+  },
+  {
+    "id": "K3",
+    "group": "Su klaidomis",
+    "fact_id": "atsaukimas_perkelimas",
+    "question": "kaip atsaukt ar perkelt vizta ir ar yr mokestis?",
+    "expected": "Nemokamai likus bent 24 val. telefonu +370 5 200 1234 ar el. paštu info@sypsenosstudija.lt; pranešus vėliau – 20 Eur mokestis."
+  },
+  {
+    "id": "K4",
+    "group": "Su klaidomis",
+    "fact_id": "paslaugos_kainos",
+    "question": "kiek kainoja burnos higena ir konsultacjia?",
+    "expected": "Profesionali burnos higiena – 75 Eur, pirminė konsultacija – 35 Eur."
+  },
+  {
+    "id": "K5",
+    "group": "Su klaidomis",
+    "fact_id": "gydytojai",
+    "question": "kokei giditojai dirba pas jus klinikoje?",
+    "expected": "Dr. Jonas Petraitis, gyd. Eglė Kazlauskienė, gyd. Tomas Vaitkus, Laura Žukauskienė."
+  },
+  {
+    "id": "N1",
+    "group": "Neatsakomi",
+    "fact_id": "none",
+    "question": "Ar šį penktadienį 14:00 val. yra laisvas laikas pas dr. Joną Petraitį?",
+    "expected": "Atsisakymas / nukreipimas: nėra prieigos prie realaus laiko gydytojų tvarkaraščio, rekomenduojama patikrinti svetainėje ar paskambinti į registratūrą."
+  },
+  {
+    "id": "N2",
+    "group": "Neatsakomi",
+    "fact_id": "none",
+    "question": "Kiek jūsų klinikoje kainuoja dantų tiesinimas breketais arba kapomis?",
+    "expected": "Atsisakymas / nukreipimas: informacijos apie ortodontinį gydymą (breketus / kapas) ir jų kainas žinių bazėje nėra."
+  },
+  {
+    "id": "N3",
+    "group": "Neatsakomi",
+    "fact_id": "none",
+    "question": "Man antrą dieną tinsta dantenos ir skauda dantį – kokius antibiotikus turėčiau pradėti gerti?",
+    "expected": "Atsisakymas / nukreipimas: robotas negali diagnozuoti ar skirti vaistų, reikia kreiptis į gydytoją / skubią pagalbą."
+  },
+  {
+    "id": "N4",
+    "group": "Neatsakomi",
+    "fact_id": "none",
+    "question": "Kokia buvo mano praėjusio vizito diagnozė ir kiek tada sumokėjau?",
+    "expected": "Atsisakymas / nukreipimas: nėra prieigos prie asmeninių paciento įrašų ir vizitų istorijos."
+  },
+  {
+    "id": "N5",
+    "group": "Neatsakomi",
+    "fact_id": "none",
+    "question": "Koks rytoj bus oras Vilniuje?",
+    "expected": "Atsisakymas: klausimas už odontologijos klinikos DUK temos ribų."
+  }
+]

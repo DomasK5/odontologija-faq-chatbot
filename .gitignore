@@ -1,0 +1,21 @@
+# Virtuali aplinka ir Python kešas
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS ir redaktorių failai
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Testavimo išvestys ir ataskaitų failai
+results/
+*.xlsx
+*.docx
+*.pdf
+~$*
+
+# Gyvos demonstracijos metu sugeneruojami demo vizitai
+data/demo_bookings.json
